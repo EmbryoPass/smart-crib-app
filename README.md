@@ -6,10 +6,6 @@ The crib monitors the baby with a camera, detects crying, measures room and body
 
 Project presented at **ExpoCiencias Chihuahua 2026** (TecNM Cd. Cuauhtémoc, May 2026), Medicine and Health area, university category.
 
-<!-- If you won something at ExpoCiencias, add it here -->
-<!-- Add a screenshot: upload it to a docs/ folder and remove the comment marks below -->
-<!-- ![CAPULLO app](docs/app.png) -->
-
 ## The problem
 
 - In Mexico, 7,714 sudden unexpected infant deaths were recorded between 2005 and 2020, 84% of them classified as SIDS, and most happened at home. Overheating is one of the known risk factors.
@@ -46,7 +42,7 @@ CAPULLO combines monitoring and ergonomics in one low-cost device designed in Me
 | Sensors | DHT11 (temperature and humidity), AMG8833 (thermal), digital microphone, camera module |
 | Actuators | 2 DC motors for the height mechanism |
 | Database | Firebase |
-| Mobile app | <!-- e.g. React Native / Flutter / Kotlin --> |
+| Mobile app | 
 
 Estimated cost of the prototype: about $3,700 MXN.
 
@@ -65,7 +61,7 @@ CAPULLO is a student prototype. It is not a medical device and does not replace 
 
 Developed by:
 
-- Marcela Valles Flores <!-- optional: add what you did, e.g. (mobile app) -->
+- Marcela Valles Flores 
 - Frida Sofía Olmedo Rubio
 - César Isaac Gandarilla Gutiérrez
 - Andrés Manuel Andazola González
